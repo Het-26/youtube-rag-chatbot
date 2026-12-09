@@ -1,0 +1,31 @@
+# Secrets (API keys)
+.env
+.env.*
+!.env.example
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Notebooks (kept locally, not part of the repo)
+*.ipynb
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local chat history database (SQLite + WAL files)
+*.db
+*.db-shm
+*.db-wal
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
